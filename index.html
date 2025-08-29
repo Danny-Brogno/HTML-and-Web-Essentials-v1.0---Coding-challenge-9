@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description:" content="maps, directions, location, hotels, restaurants">
+    <meta name="keywords:" content="maps, directions, location, hotels, restaurants">
+    <meta name="author:" content="Danny Brogno">
+    <!-- FAVICON -->
+    <link rel="icon" href="img/globe.png" type="image/favicon">
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Google Fonts - GUDEA -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gudea:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- JQUERY -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <title>CODING CHALLENGE 9</title>
+  </head>
+
+  <body>
+    
+    <!-- HEADER START -->
+    <header>
+      <nav>
+        
+        <section class="logo-container">
+          <a href="index.html" target="_blank">
+            <img src="img/globe_12093972.png" alt="logo-here">
+          </a>
+        </section>
+        
+        <ul>
+          <li class="gone">
+            <a href="search-for-homes.html">Search for Homes</a>
+          </li>
+          <li class="gone">
+            <a href="agents-and-offices.html">Agents &amp; Offices</a>
+          </li>
+          <li class="gone">
+            <a href="local-info.html">Local Information</a>
+          </li>
+          
+          <li id="invisible-burger">
+  
+            <section class="drop-links">
+  
+              <a href="#">
+                <i class="fas fa-bars"></i>
+              </a>
+  
+              <ul class="dropdown hide">
+  
+                <li>
+                  <a href="home.html">
+                    Home
+                  </a>
+                </li>
+  
+                <li>
+                  <a href="about.html">
+                    About
+                  </a>
+                </li>
+  
+                <li>
+                  <a href="gallery.html">
+                    Gallery
+                  </a>
+                </li>
+  
+                <li>
+                  <a href="contact.html">
+                    Contact
+                  </a>
+                </li>
+  
+              </ul>
+            </section>
+  
+          </li>
+        </ul>
+        
+        <section class="nav-details">
+          <div class="top">
+            <a href="index.html" target="_blank">language - ENGLISH</a>
+          </div>
+          
+          <div class="bottom">
+            <ol>
+              <li>
+                <a href="#">BUYING &amp; SELLING YOUR HOME</a>
+              </li>
+              
+              <li>
+                <a href="#">ABOUT US</a>
+              </li>
+              
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-user"></i>
+                  ACCOUNT
+                </a>
+              </li>
+            </ol>
+          </div>
+        </section>
+        
+      </nav>
+      <section id="under-nav">
+        <div class="reduced-90">
+          
+          <div class="left">
+            <label for="name">SEARCH</label>
+            <input
+              type="text"
+              name="search"
+              required
+              minlength="4"
+              maxlength="8"
+              placeholder="LOCATION"
+              />
+            </div>
+            <div class="middle">
+              <span class="flex flex-direction-column">
+                <label for="name">PRICE</label>
+                <input
+                  type="text"
+                  name="price1"
+                  required
+                  minlength="4"
+                  maxlength="8"
+                  placeholder="MIN"
+                  />
+              </span>
+              <span class="height-100 flex align-flex-end">
+                <p>
+                  TO
+                </p>
+              </span>
+              <span class="flex flex-direction-column">
+                <label for="name">PRICE</label>
+                <input
+                  type="text"
+                  name="price2"
+                  required
+                  minlength="4"
+                  maxlength="8"
+                  placeholder="MAX"
+                  />
+              </span>
+              <span class="flex flex-direction-column">
+                <label for="name">BEDS</label>
+                <input
+                  type="text"
+                  name="beds"
+                  required
+                  minlength="4"
+                  maxlength="8"
+                  placeholder="AVG."
+                  />
+              </span>
+              <span class="flex flex-direction-column">
+                <label for="name">BATHS</label>
+                <input
+                  type="text"
+                  name="baths"
+                  required
+                  minlength="4"
+                  maxlength="8"
+                  placeholder="AVG."
+                  />
+              </span>
+            </div>
+            
+            <div class="right">
+              
+              <span class="flex flex-direction-column">
+                <a href="#">UPDATE</a>
+              </span>
+              
+              <span class="flex flex-direction-column">
+                <a href="#">ADVANCED SEARCH</a>
+              </span>
+              
+            </div>
+          </div>
+          
+          
+        </div>
+      </section>
+    </header>
+    <!-- HEADER END -->
+    
+    <!-- MAIN START -->
+    <main>
+      <section class="jumbotron">
+        <div class="left">
+          <div class="element">
+            <div class="content">
+              <div class="content-left">
+                <img src="img/hotel1.jpg" alt="">
+              </div>
+              
+              <div class="content-right">
+                <div class="text">
+                  <h3>SPACIUOS COTTAGE FOR SALE</h3>
+                  <h4>&pound; 2.300.000</h4>
+                  <p>
+                    This lovely property is nested between
+                    <br>
+                    the Donut plains and the Forest of Illusions.
+                    <br>
+                    WIth 4 luxury bedrooms and 3 modern
+                    <br>
+                    bathrooms, this spacious cottage has
+                    <br>
+                    everything you and your family will
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="element">
+            <div class="content">
+              <div class="content-left">
+                <img src="img/hotel2.jpg" alt="">
+              </div>
+              
+              <div class="content-right">
+                <div class="text">
+                  <h3>SPACIUOS COTTAGE FOR SALE</h3>
+                  <h4>&pound; 1.300.000</h4>
+                  <p>
+                    This lovely property is nested between
+                    <br>
+                    the Donut plains and the Forest of Illusions.
+                    <br>
+                    WIth 4 luxury bedrooms and 3 modern
+                    <br>
+                    bathrooms, this spacious cottage has
+                    <br>
+                    everything you and your family will
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="element">
+            <div class="content">
+              <div class="content-left">
+                <img src="img/hotel3.jpg" alt="">
+              </div>
+              
+              <div class="content-right">
+                <div class="text">
+                  <h3>SPACIUOS COTTAGE FOR SALE</h3>
+                  <h4>&pound; 3.400.000</h4>
+                  <p>
+                    This lovely property is nested between
+                    <br>
+                    the Donut plains and the Forest of Illusions.
+                    <br>
+                    WIth 4 luxury bedrooms and 3 modern
+                    <br>
+                    bathrooms, this spacious cottage has
+                    <br>
+                    everything you and your family will
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="element">
+            <div class="content">
+              <div class="content-left">
+                <img src="img/hotel4.jpg" alt="">
+              </div>
+              
+              <div class="content-right">
+                <div class="text">
+                  <h3>SPACIUOS COTTAGE FOR SALE</h3>
+                  <h4>&pound; 4.500.000</h4>
+                  <p>
+                    This lovely property is nested between
+                    <br>
+                    the Donut plains and the Forest of Illusions.
+                    <br>
+                    WIth 4 luxury bedrooms and 3 modern
+                    <br>
+                    bathrooms, this spacious cottage has
+                    <br>
+                    everything you and your family will
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="element">
+            <div class="content">
+              <div class="content-left">
+                <img src="img/hotel5.jpg" alt="">
+              </div>
+              
+              <div class="content-right">
+                <div class="text">
+                  <h3>SPACIUOS COTTAGE FOR SALE</h3>
+                  <h4>&pound; 4.800.000</h4>
+                  <p>
+                    This lovely property is nested between
+                    <br>
+                    the Donut plains and the Forest of Illusions.
+                    <br>
+                    WIth 4 luxury bedrooms and 3 modern
+                    <br>
+                    bathrooms, this spacious cottage has
+                    <br>
+                    everything you and your family will
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="element">
+            <div class="content">
+              <div class="content-left">
+                <img src="img/hotel6.jpg" alt="">
+              </div>
+              
+              <div class="content-right">
+                <div class="text">
+                  <h3>SPACIUOS COTTAGE FOR SALE</h3>
+                  <h4>&pound; 6.300.000</h4>
+                  <p>
+                    This lovely property is nested between
+                    <br>
+                    the Donut plains and the Forest of Illusions.
+                    <br>
+                    WIth 4 luxury bedrooms and 3 modern
+                    <br>
+                    bathrooms, this spacious cottage has
+                    <br>
+                    everything you and your family will
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="element">
+            <div class="content">
+              <div class="content-left">
+                <img src="img/hotel1.jpg" alt="">
+              </div>
+              
+              <div class="content-right">
+                <div class="text">
+                  <h3>SPACIUOS COTTAGE FOR SALE</h3>
+                  <h4>&pound; 7.400.000</h4>
+                  <p>
+                    This lovely property is nested between
+                    <br>
+                    the Donut plains and the Forest of Illusions.
+                    <br>
+                    WIth 4 luxury bedrooms and 3 modern
+                    <br>
+                    bathrooms, this spacious cottage has
+                    <br>
+                    everything you and your family will
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="element">
+            <div class="content">
+              <div class="content-left">
+                <img src="img/hotel8.jpg" alt="">
+              </div>
+              
+              <div class="content-right">
+                <div class="text">
+                  <h3>SPACIUOS COTTAGE FOR SALE</h3>
+                  <h4>&pound; 8.700.000</h4>
+                  <p>
+                    This lovely property is nested between
+                    <br>
+                    the Donut plains and the Forest of Illusions.
+                    <br>
+                    WIth 4 luxury bedrooms and 3 modern
+                    <br>
+                    bathrooms, this spacious cottage has
+                    <br>
+                    everything you and your family will
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="element">
+            <div class="content">
+              <div class="content-left">
+                <img src="img/hotel9.jpg" alt="">
+              </div>
+              
+              <div class="content-right">
+                <div class="text">
+                  <h3>SPACIUOS COTTAGE FOR SALE</h3>
+                  <h4>&pound; 9.600.000</h4>
+                  <p>
+                    This lovely property is nested between
+                    <br>
+                    the Donut plains and the Forest of Illusions.
+                    <br>
+                    WIth 4 luxury bedrooms and 3 modern
+                    <br>
+                    bathrooms, this spacious cottage has
+                    <br>
+                    everything you and your family will
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="right">
+        </div>
+      </section>
+      
+      <!-- BANNER START-->
+      <div class="banner">
+        
+        <div class="top">
+          <h2>CONTACT US BY CLICKING <b class="contact-now">HERE</b></h2>
+          <div id="myNav" class="overlay">
+            
+            <!-- Button to close the overlay navigation -->
+            <a href="javascript:void(0)" class="closebtn">&times;</a>
+            
+            <!-- Overlay content -->
+            <div class="overlay-content">
+              <div class="inside">
+                
+                <!-- 1 -->
+                <section class="big">
+                  <h3>CONTACT US</h3>
+                </section>
+                
+                <!-- 2 -->
+                <section>
+                  <!-- LEFT -->
+                  <div class="left">
+                    
+                    <div class="upper">
+                      <label for="topic-select">Please select a topic for your enquiry *</label>
+                      <select name="myDropdown" id="myDropdown" required>
+                        <option value="option1">I have issues with my reservation</option>
+                        <option value="option2">I want to buy a house</option>
+                        <option value="option3">I want to rent a house</option>
+                        <option value="option4">I have a complaint about my landlord</option>
+                      </select>
+                    </div>
+                    
+                    <div class="lower">
+                      <textarea name="Text1" cols="40" rows="7" placeholder="Write your message here" required></textarea>
+                    </div>
+                  </div>
+                  
+                  <!-- RIGHT -->
+                  <div class="right">
+                    
+                    <div>
+                      <label for="firstname">First Name:</label>
+                      <input type="text" id="firstname" name="firstname" required>
+                    </div>
+                    
+                    <div>
+                      <label for="lastname">Last Name:</label>
+                      <input type="text" id="lastname" name="lastname" required>
+                    </div>
+                    
+                    <div>
+                      <label for="email">Email:</label>
+                      <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                  </div>
+                </section>
+                
+                <!-- 3 -->
+                <section>
+                  <button type="button" name="button">SEND</button>
+                </section>
+                
+              </div>
+            </div>
+            
+          </div>
+        </div>
+        
+      </div>
+      <!-- BANNER END-->
+    </main>
+    <!-- MAIN END -->
+    
+
+    <!-- FOOTER START -->
+    <footer>
+      
+      <!-- TOP FOOTER -->
+      <section class="top-footer">
+        
+        <div class="left">
+          <div class="titles">
+            
+            <h2>
+              CONTACT US
+            </h2>
+            
+            <h3>
+              SEND US A MESSAGE
+            </h3>
+            
+          </div>
+          
+          <form class="form" action="/submit-form" method="post">
+            
+            <input type="text" id="fullname-form" name="firstName" placeholder="FIRSTNAME" required>
+
+            <input type="email" id="email-form" name="email" placeholder="test@gmail.com" required>
+
+            <textarea name="Text1" cols="40" rows="7" placeholder="Your message here"></textarea>
+
+            <div class="form-submit-container">
+              <input type="submit" value="Submit" id="submit-form" >
+            </div>
+            
+          </form>
+        </div>
+        
+        <div class="middle">
+          <div class="titles">
+            
+            <h2>
+              SITEMAP
+            </h2>
+            
+            <h3>
+              ALL OUR PAGES
+            </h3>
+            
+          </div>
+          
+          <ul>
+            
+            <li>
+              <a href="index.html">
+                HOME
+              </a>
+            </li>
+            
+            <li>
+              <a href="about-us.html">
+                ABOUT US
+              </a>
+            </li>
+            
+            <li>
+              <a href="features.html">
+                FEATURES
+              </a>
+            </li>
+            
+            <li>
+              <a href="pricing.html">
+                PRICING
+              </a>
+            </li>
+            
+            <li class="cursor-pointer">
+              <a class="contact-now">
+                CONTACT US
+              </a>
+            </li>
+          </ul>
+          
+        </div>
+        
+        <div class="right">
+          <div class="top">
+            <section>
+            </section>
+          </div>
+          <div class="bottom">
+            
+            <div class="phone">
+              
+              <span>
+                <i class="fa-solid fa-phone"></i>
+              </span>
+              
+              <span>
+                <a href="tel:+390212345678">+39 02 12345678</a>
+              </span>
+              
+            </div>
+            
+            <div class="email">
+              
+              <span>
+                <i class="fa-solid fa-envelope"></i>
+              </span>
+              
+              <span>
+                <a href="mailto:fake.email@fakeemail.com">fake.email@fakeemail.com</a>
+              </span>
+              
+            </div>
+            
+          </div>
+        </div>
+        
+      </section>
+      
+      <!-- BOTTOM FOOTER -->
+      <section class="under-footer">
+        <p>
+          COPYRIGHT 2001. ALL RIGHTS RESERVED "WORLD TRAVEL"
+        </p>
+        
+        <div class="scroll-top-btn">
+          
+          <ul>
+            <li>
+              <i class="fas fa-chevron-up"></i>
+            </li>
+          </ul>
+        </div>
+      </section>
+      
+    </footer>
+    <!-- FOOTER END -->
+
+  </body>
+
+</html>
